@@ -1,0 +1,40 @@
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+credentials.json
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Datasets
+*.csv
+*.zip
+/Covid-19 Twitter Dataset (Apr-Jun 2020).csv/
+/disaster.csv/
+
+# Temporary files
+tempCodeRunnerFile*
+*.tmp
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE files
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# System files
+Thumbs.db
+.DS_Store
